@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\test\\TailorApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9D17EDFF-28A6-4449-B55D-ED01D0130551}|TailorApp\\TailorApp.csproj|d:\\test\\tailorapp\\tailorapp\\forms\\customerclothe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D17EDFF-28A6-4449-B55D-ED01D0130551}|TailorApp\\TailorApp.csproj|solutionrelative:tailorapp\\forms\\customerclothe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D17EDFF-28A6-4449-B55D-ED01D0130551}|TailorApp\\TailorApp.csproj|d:\\test\\tailorapp\\tailorapp\\forms\\customerclothe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D17EDFF-28A6-4449-B55D-ED01D0130551}|TailorApp\\TailorApp.csproj|solutionrelative:tailorapp\\forms\\customerclothe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomerClothe.cs",
+              "DocumentMoniker": "D:\\test\\TailorApp\\TailorApp\\Forms\\CustomerClothe.cs",
+              "RelativeDocumentMoniker": "TailorApp\\Forms\\CustomerClothe.cs",
+              "ToolTip": "D:\\test\\TailorApp\\TailorApp\\Forms\\CustomerClothe.cs",
+              "RelativeToolTip": "TailorApp\\Forms\\CustomerClothe.cs",
+              "ViewState": "AgIAAD4GAAAAAAAAAAAAAEQGAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T10:09:34.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerClothe.cs [Design]",
+              "DocumentMoniker": "D:\\test\\TailorApp\\TailorApp\\Forms\\CustomerClothe.cs",
+              "RelativeDocumentMoniker": "TailorApp\\Forms\\CustomerClothe.cs",
+              "ToolTip": "D:\\test\\TailorApp\\TailorApp\\Forms\\CustomerClothe.cs [Design]",
+              "RelativeToolTip": "TailorApp\\Forms\\CustomerClothe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T10:09:25.275Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

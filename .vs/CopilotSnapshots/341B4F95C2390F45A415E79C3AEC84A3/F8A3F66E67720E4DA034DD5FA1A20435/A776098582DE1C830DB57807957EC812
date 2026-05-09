@@ -1,0 +1,93 @@
+﻿using System;
+using System.Reflection;
+using System.Windows.Forms;
+
+using TailorApp;
+using TailorApp.Forms;
+
+namespace TailorApp.Forms
+{
+    public partial class CustomerMesurnments : UserControl
+    {
+        private UserControl activeControl = null;
+
+        
+
+        public CustomerMesurnments()
+        {
+            InitializeComponent();
+
+            // Enable Double Buffer on this control
+            this.SetStyle(ControlStyles.AllPaintingInWmPaint |
+                          ControlStyles.OptimizedDoubleBuffer |
+                          ControlStyles.UserPaint, true);
+            this.UpdateStyles();
+
+            // Enable Double Buffer on Panel
+            EnableDoubleBuffering(_panelcustomer);
+        }
+
+        // ================== ENABLE DOUBLE BUFFER ==================
+        private void EnableDoubleBuffering(Control control)
+        {
+            if (control == null) return;
+
+            typeof(Control)
+                .GetProperty("DoubleBuffered",
+                BindingFlags.NonPublic | BindingFlags.Instance)
+                ?.SetValue(control, true, null);
+        }
+
+        // ================== OPEN USER CONTROL ==================
+        private void OpenChildControl(UserControl newControl)
+        {
+            if (newControl == null || _Mainpanel == null)
+                return;
+
+            try
+            {
+                _Mainpanel.SuspendLayout();
+
+                // 🔴 Remove old control completely
+                if (activeControl != null)
+                {
+                    _Mainpanel.Controls.Remove(activeControl);
+                    activeControl.Dispose();
+                    activeControl = null;
+                }
+
+                // ✅ Add new control
+                activeControl = newControl;
+                activeControl.Dock = DockStyle.Fill;
+
+                _Mainpanel.Controls.Add(activeControl);
+                activeControl.BringToFront();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error loading view:\n" + ex.Message);
+            }
+            finally
+            {
+                _Mainpanel.ResumeLayout();
+            }
+        }
+
+        // ================== BUTTON EVENTS ==================
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            OpenChildControl(new CustomerClothe());
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            OpenChildControl(new CustomerGoth());
+        }
+
+        private void _customerpanle_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+    }
+}

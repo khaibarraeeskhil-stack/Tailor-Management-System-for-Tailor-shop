@@ -1,0 +1,166 @@
+D:\test\TailorApp\TailorApp\bin\Debug\TailorApp.exe.config
+D:\test\TailorApp\TailorApp\bin\Debug\TailorApp.exe
+D:\test\TailorApp\TailorApp\bin\Debug\TailorApp.pdb
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.csproj.AssemblyReference.cache
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.Properties.Resources.resources
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.csproj.GenerateResource.cache
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.csproj.CoreCompileInputs.cache
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.exe
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.pdb
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.exe.config
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.Mainform.resources
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.CustomerClothe.resources
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.CustomerGoth.resources
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.Home.resources
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.SellingRakht.resources
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.Stock.resources
+D:\test\TailorApp\TailorApp\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\test\TailorApp\TailorApp\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\test\TailorApp\TailorApp\bin\Debug\CrystalDecisions.Shared.dll
+D:\test\TailorApp\TailorApp\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\test\TailorApp\TailorApp\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\test\TailorApp\TailorApp\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\test\TailorApp\TailorApp\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\test\TailorApp\TailorApp\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\test\TailorApp\TailorApp\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\test\TailorApp\TailorApp\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\test\TailorApp\TailorApp\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\test\TailorApp\TailorApp\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\test\TailorApp\TailorApp\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\test\TailorApp\TailorApp\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\test\TailorApp\TailorApp\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\test\TailorApp\TailorApp\bin\Debug\stdole.dll
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.csproj.Up2Date
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.ClohtStatus.resources
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.Empolleys.resources
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.Settings.resources
+D:\test\TailorApp\TailorApp\bin\Debug\MaterialSkin.dll
+D:\test\TailorApp\TailorApp\bin\Debug\MetroFramework.dll
+D:\test\TailorApp\TailorApp\bin\Debug\MetroFramework.Fonts.dll
+D:\test\TailorApp\TailorApp\bin\Debug\Bunifu.Licensing.dll
+D:\test\TailorApp\TailorApp\bin\Debug\Bunifu.UI.WinForms.dll
+D:\test\TailorApp\TailorApp\bin\Debug\CuoreUI.dll
+D:\test\TailorApp\TailorApp\bin\Debug\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\test\TailorApp\TailorApp\bin\Debug\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\test\TailorApp\TailorApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\test\TailorApp\TailorApp\bin\Debug\Newtonsoft.Json.dll
+D:\test\TailorApp\TailorApp\bin\Debug\QRCoder.dll
+D:\test\TailorApp\TailorApp\bin\Debug\SiticoneNetFrameworkUI.dll
+D:\test\TailorApp\TailorApp\bin\Debug\System.Buffers.dll
+D:\test\TailorApp\TailorApp\bin\Debug\System.CodeDom.dll
+D:\test\TailorApp\TailorApp\bin\Debug\System.Collections.Immutable.dll
+D:\test\TailorApp\TailorApp\bin\Debug\System.IO.Pipelines.dll
+D:\test\TailorApp\TailorApp\bin\Debug\System.Memory.dll
+D:\test\TailorApp\TailorApp\bin\Debug\System.Numerics.Vectors.dll
+D:\test\TailorApp\TailorApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\test\TailorApp\TailorApp\bin\Debug\System.Text.Encodings.Web.dll
+D:\test\TailorApp\TailorApp\bin\Debug\System.Text.Json.dll
+D:\test\TailorApp\TailorApp\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\test\TailorApp\TailorApp\bin\Debug\System.ValueTuple.dll
+D:\test\TailorApp\TailorApp\bin\Debug\Bunifu.UI.WinForms.xml
+D:\test\TailorApp\TailorApp\bin\Debug\Microsoft.AspNetCore.Cryptography.Internal.xml
+D:\test\TailorApp\TailorApp\bin\Debug\Microsoft.AspNetCore.Cryptography.KeyDerivation.xml
+D:\test\TailorApp\TailorApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\test\TailorApp\TailorApp\bin\Debug\Newtonsoft.Json.xml
+D:\test\TailorApp\TailorApp\bin\Debug\System.Buffers.xml
+D:\test\TailorApp\TailorApp\bin\Debug\System.CodeDom.xml
+D:\test\TailorApp\TailorApp\bin\Debug\System.Collections.Immutable.xml
+D:\test\TailorApp\TailorApp\bin\Debug\System.IO.Pipelines.xml
+D:\test\TailorApp\TailorApp\bin\Debug\System.Memory.xml
+D:\test\TailorApp\TailorApp\bin\Debug\System.Numerics.Vectors.xml
+D:\test\TailorApp\TailorApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\test\TailorApp\TailorApp\bin\Debug\System.Text.Encodings.Web.xml
+D:\test\TailorApp\TailorApp\bin\Debug\System.Text.Json.xml
+D:\test\TailorApp\TailorApp\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\test\TailorApp\TailorApp\bin\Debug\System.ValueTuple.xml
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.csproj.SuggestedBindingRedirects.cache
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.Unpaidcoustomerfromcloths.resources
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.UnpaidcustomerFormrakht.resources
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.login.resources
+D:\test\TailorApp\TailorApp\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\test\TailorApp\TailorApp\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\test\TailorApp\TailorApp\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\test\TailorApp\TailorApp\bin\Debug\Microsoft.ReportViewer.WinForms.xml
+D:\test\TailorApp\TailorApp\bin\Debug\Reports\ClothesReport.rpt
+D:\test\TailorApp\TailorApp\bin\Debug\Reports\VestReport1.rpt
+D:\test\TailorApp\TailorApp\bin\Debug\Reports\ClothesReport.cs
+D:\test\TailorApp\TailorApp\bin\Debug\Reports\VestReport1.cs
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.Reports.ReportClothload.resources
+D:\test\TailorApp\TailorApp\obj\Debug\TailorApp.Reports.Reportvestload.resources
+D:\test\TailorApp\TailorApp\bin\Debug\Reports\Receipt.rpt
+D:\test\TailorApp\TailorApp\bin\Debug\Reports\Receipt.cs
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\Reports\ClothesReport.rpt
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\Reports\VestReport1.rpt
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\Reports\Receipt.rpt
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\Reports\ClothesReport.cs
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\Reports\VestReport1.cs
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\Reports\Receipt.cs
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\TailorApp.exe.config
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\TailorApp.exe
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\TailorApp.pdb
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\Bunifu.Licensing.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\Bunifu.UI.WinForms.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\CuoreUI.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\MaterialSkin.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\MetroFramework.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\MetroFramework.Fonts.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\Newtonsoft.Json.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\QRCoder.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\SiticoneNetFrameworkUI.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.Buffers.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.CodeDom.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.Collections.Immutable.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.IO.Pipelines.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.Memory.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.Numerics.Vectors.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.Text.Encodings.Web.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.Text.Json.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.ValueTuple.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\stdole.dll
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\Bunifu.UI.WinForms.xml
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\Microsoft.AspNetCore.Cryptography.Internal.xml
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\Microsoft.AspNetCore.Cryptography.KeyDerivation.xml
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\Microsoft.ReportViewer.WinForms.xml
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\Newtonsoft.Json.xml
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.Buffers.xml
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.CodeDom.xml
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.Collections.Immutable.xml
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.IO.Pipelines.xml
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.Memory.xml
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.Numerics.Vectors.xml
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.Text.Encodings.Web.xml
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.Text.Json.xml
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Applictation\App softawre\TailorApp\TailorApp\bin\Debug\System.ValueTuple.xml
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.csproj.AssemblyReference.cache
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.csproj.SuggestedBindingRedirects.cache
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.exe.config
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.ClohtStatus.resources
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.CustomerClothe.resources
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.CustomerGoth.resources
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.Empolleys.resources
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.Home.resources
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.login.resources
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.Reports.ReportClothload.resources
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.Reports.Reportvestload.resources
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.SellingRakht.resources
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.Settings.resources
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.Stock.resources
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.Unpaidcoustomerfromcloths.resources
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.Forms.UnpaidcustomerFormrakht.resources
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.Mainform.resources
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.Properties.Resources.resources
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.csproj.GenerateResource.cache
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.csproj.CoreCompileInputs.cache
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.csproj.Up2Date
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.exe
+D:\Applictation\App softawre\TailorApp\TailorApp\obj\Debug\TailorApp.pdb
